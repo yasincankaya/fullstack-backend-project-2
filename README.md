@@ -24,7 +24,7 @@ Java ile bir hesap makinesi yazacaksın. `Calculator` sınıfını tamamlayarak 
 3. **`multiply`** (TODO 7–9): Aynı pattern, çarpma.
 4. **`divide`** (TODO 10–13): `b == 0` ise ekrana `"Sıfıra bölme yapılamaz!"` yaz ve `0` döndür (geçmişe **ekleme**). Değilse böl, geçmişe ekle, döndür.
 5. **`addHistory`** (TODO 14–15): Dizi dolmamışsa doğrudan ekle. Doluysa FIFO: hepsini bir sola kaydır, sona yaz.
-6. **`printHistory`** (TODO 16–17): Boşsa bilgi mesajı; değilse `1. ...`, `2. ...` biçiminde listele.
+6. **`printHistory`** (TODO 16–17): Boşsa bilgi mesajı; değilse `1) ...`, `2) ...` biçiminde listele (numaralandırmada nokta değil parantez — testler `1)` bekliyor).
 
 > 💡 `HISTORY_SIZE` değeri tanımlı — onu kullan, koda `10` yazma. FIFO kaydırma: `for (int i = 1; i < history.length; i++) history[i-1] = history[i];` Geçmiş formatı tutarlı olsun: `"5.0 + 3.0 = 8.0"`.
 
